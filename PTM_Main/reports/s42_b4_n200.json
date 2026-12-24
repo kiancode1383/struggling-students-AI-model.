@@ -1,0 +1,117 @@
+{
+  "name": "s42_b4_n200",
+  "timestamp": "2026-12-24T22:15:04",
+  "config": {
+    "n_students": 200,
+    "seed": 42,
+    "batch_size": 4,
+    "epochs": 15,
+    "lr": 0.0001,
+    "slice_seed": 42,
+    "text_model": "google-bert/bert-base-cased",
+    "run_model": "PTM"
+  },
+  "split": {
+    "train": 140,
+    "valid": 19,
+    "test": 41,
+    "train_rows": 2815,
+    "no_leakage": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.375573,
+      "val_loss": 0.342433
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.349337,
+      "val_loss": 0.301233
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.332826,
+      "val_loss": 0.300698
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.325453,
+      "val_loss": 0.287776
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.322383,
+      "val_loss": 0.29138
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.319323,
+      "val_loss": 0.302739
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.318838,
+      "val_loss": 0.296137
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.312613,
+      "val_loss": 0.291319
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.312761,
+      "val_loss": 0.297731
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.310012,
+      "val_loss": 0.293555
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.304785,
+      "val_loss": 0.284517
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.304134,
+      "val_loss": 0.28303
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.300136,
+      "val_loss": 0.306867
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.298152,
+      "val_loss": 0.298294
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.298308,
+      "val_loss": 0.308433
+    }
+  ],
+  "best_epoch": 12,
+  "metrics": {
+    "0.5": {
+      "threshold": 0.5,
+      "roc_auc": 0.6026032509793036,
+      "accuracy": 0.7426829268292683,
+      "precision": 0.5294117647058824,
+      "recall": 0.1261682242990654,
+      "f1": 0.2037735849056604
+    },
+    "best_threshold": {
+      "threshold": 0.19327785074710846,
+      "roc_auc": 0.6026032509793036,
+      "accuracy": 0.4329268292682927,
+      "precision": 0.27943760984182775,
+      "recall": 0.7429906542056075,
+      "f1": 0.4061302681992337
+    }
+  }
+}
